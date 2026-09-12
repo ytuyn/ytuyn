@@ -1,16 +1,20 @@
-## Hi there 👋
+# مرحباً بك في صفحتي الشخصية 👋
 
-<!--
-**ytuyn/ytuyn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 نبذة عني:
+طالبة هندسة برمجيات / برمجة حاسب | مهتمة بتطوير واجهات الويب (Front-End Development) وبناء تجارب مستخدم مميزة.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ المهارات والتقنيات (Skills):
+- **Front-End:** HTML5, CSS3, JavaScript
+- mySQL , php
+- **Tools & Platforms:** Git, GitHub, VS Code,visualStudio
+
+---
+
+### 📂 أبرز المشاريع (Projects):
+* **[بوابة الخدمات الطلابية (Student Portal)](https://github.com/ytuyn/web-git):** مشروع موقع ويب تفاعلي ودليل للخدمات والمقررات الطلابية.
+---
+
+### 📬 تواصل معي:
+- **GitHub:** [ytuyn](https://github.com/ytuyn)
