@@ -1,20 +1,23 @@
-# مرحباً بك في صفحتي الشخصية 👋
+# Welcome to my Profile 👋
 
-### 👩‍💻 نبذة عني:
-طالبة هندسة برمجيات / برمجة حاسب | مهتمة بتطوير واجهات الويب (Front-End Development) وبناء تجارب مستخدم مميزة.
-
----
-
-### 🛠️ المهارات والتقنيات (Skills):
-- **Front-End:** HTML5, CSS3, JavaScript
-- mySQL , php
-- **Tools & Platforms:** Git, GitHub, VS Code,visualStudio
+### 👩‍💻 About Me:
+Software Engineering student (Computer Programming) | Passionate about Front-End Web Development, UI/UX design, and building responsive, user-friendly web applications and systems.
 
 ---
 
-### 📂 أبرز المشاريع (Projects):
-* **[بوابة الخدمات الطلابية (Student Portal)](https://github.com/ytuyn/web-git):** مشروع موقع ويب تفاعلي ودليل للخدمات والمقررات الطلابية.
+### 🛠️ Skills & Technologies:
+- **Front-End:** HTML5, CSS3, JavaScript, React, Vite, Bootstrap
+- **Back-End & Databases:** PHP, MySQL, Oracle, C#, ASP.NET Core (Razor Pages), Python
+- **Design & Tools:** Figma, Git, GitHub, VS Code, Visual Studio, Vercel
+
 ---
 
-### 📬 تواصل معي:
+### 📂 Featured Projects:
+* **[Student Portal](https://github.com/ytuyn/web-git):** An interactive web application and directory for student services and courses.
+
+---
+
+### 📬 Connect With Me:
 - **GitHub:** [ytuyn](https://github.com/ytuyn)
+- **Portfolio & Social Links:** [linktr.ee/programing](https://linktr.ee/programing)
+
